@@ -1,0 +1,17 @@
+#HAI
+#OBTW this is a comment #TLDR
+#MAEK HEAD #GIMMEH TITLE My Title #OIC #MKAY
+#MAEK PARAGRAF
+#IHAZ x #ITIZ hello! #MKAY
+This is a paragraph.
+#GIMMEH BOLD very strong #OIC
+#GIMMEH ITALICS very soft #OIC
+#LEMMESEE x #OIC
+#MKAY
+#MAEK LIST
+#GIMMEH ITEM First item #OIC
+#GIMMEH ITEM Second item #OIC
+#MKAY
+#GIMMEH LINX https://example.com #OIC
+#GIMMEH NEWLINE
+#KBYE
